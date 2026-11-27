@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Shared-folder photos from other teams: course use only, do not publish
+data/shared/
+
+# Raw originals (keep on your PC, they may contain GPS or personal info)
+data/raw/
+
+# Big files: training outputs and caches
+runs/
+cache/
+*.pt
+*.pth
+# keep the final exported models (small): uncomment next lines if you want them in git
+# !models/*.onnx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
