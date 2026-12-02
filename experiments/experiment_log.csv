@@ -29,3 +29,6 @@ efficientnet_b0_finetune1_s1_sz320,efficientnet_b0,finetune,1,basic,0.3,0.0001,0
 efficientnet_b0_finetune3_s1_sz384,efficientnet_b0,finetune,3,basic,0.3,0.0001,0.001,cosine,False,384,20,1,16,0.5529,0.5521,53,3707855
 efficientnet_b0_finetune1_s2_sz320,efficientnet_b0,finetune,1,basic,0.3,0.0001,0.001,cosine,False,320,20,2,9,0.5588,0.5626,30,1138359
 efficientnet_b0_finetune3_s2_sz384,efficientnet_b0,finetune,3,basic,0.3,0.0001,0.001,cosine,False,384,20,2,13,0.5765,0.5842,54,3707855
+efficientnet_b0_finetune1_s0_final,efficientnet_b0,finetune,1,basic,0.3,0.0001,0.001,cosine,False,320,20,0,9,0.5941,0.5938,35,1138359
+efficientnet_b0_finetune1_s1_final,efficientnet_b0,finetune,1,basic,0.3,0.0001,0.001,cosine,False,320,20,1,17,0.5471,0.5478,30,1138359
+efficientnet_b0_finetune1_s2_final,efficientnet_b0,finetune,1,basic,0.3,0.0001,0.001,cosine,False,320,20,2,9,0.5588,0.5626,31,1138359
