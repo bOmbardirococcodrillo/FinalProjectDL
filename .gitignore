@@ -22,3 +22,5 @@ cache/
 .DS_Store
 Thumbs.db
 .vscode/
+
+data/crosscheck_images/

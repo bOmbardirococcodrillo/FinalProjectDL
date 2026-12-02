@@ -1,0 +1,11 @@
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib
+torch
+torchvision
+timm
+onnx
+onnxruntime
+gradio
