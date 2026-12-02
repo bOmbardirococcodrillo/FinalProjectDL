@@ -59,6 +59,8 @@ p.add_argument("--seed", type=int, default=0)
 p.add_argument("--tag", default="", help="added to the run name, e.g. _aug_none")
 p.add_argument("--no-pretrained", action="store_true")
 p.add_argument("--eval-test", action="store_true", help="ALSO evaluate the test set. Use once, for the final model only.")
+p.add_argument("--bn-train", action="store_true",
+               help="old behaviour: batch-norm of frozen layers keeps updating (usually worse). Default: frozen layers keep their BN statistics")
 p.add_argument("--force", action="store_true")
 p.add_argument("--cache", default="cache")
 p.add_argument("--log", default="experiments/experiment_log.csv")
@@ -255,6 +257,10 @@ best = {"f1": -1, "epoch": -1, "acc": 0}
 log_rows = []
 for ep in range(a.epochs):
     model.train()
+    if a.mode in ("frozen", "finetune") and not a.bn_train:
+        for mod in model.modules():            # frozen layers must not change their batch-norm statistics
+            if isinstance(mod, nn.modules.batchnorm._BatchNorm) and not any(q.requires_grad for q in mod.parameters(recurse=False)):
+                mod.eval()
     perm = np.random.permutation(tr)
     tl, nb = 0.0, 0
     for s in range(steps_per_epoch):
