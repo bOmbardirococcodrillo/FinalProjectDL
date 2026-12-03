@@ -1,0 +1,85 @@
+file,true,predicted,confidence,prob_of_true_class,cause
+TeamX_Illia_Plastic_135.jpg,plastic,reject,1.0,0.0,look-alike material
+TeamX_Illia_Plastic_130.jpg,plastic,electronics,0.996,0.003,look-alike material
+TeamX_Illia_Reject_136.jpg,reject,electronics,0.991,0.005,glare / reflection
+TeamX_Illia_Reject_148.jpg,reject,electronics,0.989,0.01,look-alike material
+TeamX_Dmytro_Metal_133.jpg,metal,electronics,0.987,0.007,cluttered background
+TeamX_Dmytro_Metal_131.jpg,metal,glass,0.976,0.006,look-alike material
+TeamX_Illia_Reject_146.jpg,reject,electronics,0.976,0.0,reject vs electronics
+TeamX_Illia_Reject_128.jpg,reject,electronics,0.971,0.021,unclear object
+TeamX_Illia_Reject_144.jpg,reject,electronics,0.962,0.015,look-alike material
+TeamX_Illia_Reject_127.jpg,reject,electronics,0.959,0.04,look-alike material
+TeamX_Jonas_Electronics_134.jpg,electronics,reject,0.955,0.022,unclear object
+TeamX_Dmytro_Metal_148.jpg,metal,plastic,0.95,0.012,label noise
+TeamX_Dmytro_Metal_150.jpg,metal,reject,0.95,0.019,unclear object
+TeamX_Jonas_Electronics_147.jpg,electronics,reject,0.938,0.035,glare / reflection
+TeamX_Illia_Paper_134.jpg,paper,reject,0.937,0.002,look-alike material
+TeamX_Dmytro_Metal_126.jpg,metal,glass,0.917,0.009,look-alike material
+TeamX_Illia_Reject_130.jpg,reject,electronics,0.911,0.052,look-alike material
+TeamX_Dmytro_Metal_127.jpg,metal,glass,0.883,0.005,look-alike material
+TeamX_Mykhailo_Organic_143.jpg,organic,plastic,0.876,0.113,unclear object
+TeamX_Jonas_Electronics_139.jpg,electronics,reject,0.858,0.087,look-alike material
+TeamX_Jonas_Electronics_138.jpg,electronics,metal,0.848,0.032,look-alike material
+TeamX_Dmytro_Metal_129.jpg,metal,glass,0.839,0.107,unclear object
+TeamX_Jonas_Electronics_135.jpg,electronics,reject,0.828,0.074,unclear object
+TeamX_Illia_Glass_132.jpg,glass,metal,0.825,0.129,look-alike material
+TeamX_Illia_Plastic_128.jpg,plastic,metal,0.813,0.179,other
+TeamX_Dmytro_Metal_135.jpg,metal,glass,0.804,0.127,unclear object
+TeamX_Illia_Plastic_134.jpg,plastic,glass,0.803,0.077,glare / reflection
+TeamX_Illia_Reject_129.jpg,reject,electronics,0.801,0.141,look-alike material
+TeamX_Illia_Plastic_131.jpg,plastic,reject,0.8,0.017,unclear object
+TeamX_Dmytro_Metal_125.jpg,metal,glass,0.795,0.082,look-alike material
+TeamX_Illia_Glass_145.jpg,glass,reject,0.786,0.013,unclear object
+TeamX_Illia_Reject_139.jpg,reject,electronics,0.785,0.21,other
+TeamX_Illia_Reject_126.jpg,reject,electronics,0.772,0.162,reject vs electronics
+TeamX_Dmytro_Metal_143.jpg,metal,electronics,0.757,0.051,unclear object
+TeamX_Mykhailo_Organic_133.jpg,organic,plastic,0.753,0.007,unclear object
+TeamX_Mykhailo_Organic_137.jpg,organic,paper,0.746,0.008,look-alike material
+TeamX_Illia_Glass_143.jpg,glass,plastic,0.741,0.18,unclear object
+TeamX_Jonas_Electronics_156.jpg,electronics,reject,0.738,0.232,unclear object
+TeamX_Mykhailo_Organic_130.jpg,organic,metal,0.73,0.091,bad light / blur
+TeamX_Mykhailo_Organic_134.jpg,organic,plastic,0.73,0.068,look-alike material
+TeamX_Dmytro_Metal_139.jpg,metal,glass,0.726,0.194,unclear object
+TeamX_Illia_Plastic_125.jpg,plastic,glass,0.716,0.068,unclear object
+TeamX_Illia_Reject_138.jpg,reject,electronics,0.713,0.241,bad light / blur
+TeamX_Illia_Plastic_143.jpg,plastic,electronics,0.708,0.005,look-alike material
+TeamX_Dmytro_Metal_136.jpg,metal,plastic,0.694,0.031,look-alike material
+TeamX_Dmytro_Metal_124.jpg,metal,glass,0.692,0.154,look-alike material
+TeamX_Illia_Reject_137.jpg,reject,electronics,0.688,0.088,look-alike material
+TeamX_Illia_Glass_134.jpg,glass,metal,0.645,0.084,unclear object
+TeamX_Illia_Reject_142.jpg,reject,electronics,0.644,0.05,other
+TeamX_Jonas_Electronics_154.jpg,electronics,metal,0.643,0.093,unclear object
+TeamX_Illia_Plastic_129.jpg,plastic,reject,0.641,0.076,glare / reflection
+TeamX_Illia_Plastic_137.jpg,plastic,metal,0.64,0.062,bad light / blur
+TeamX_Illia_Reject_141.jpg,reject,electronics,0.631,0.033,other
+TeamX_Dmytro_Metal_130.jpg,metal,glass,0.628,0.016,bad light / blur
+TeamX_Illia_Plastic_138.jpg,plastic,reject,0.623,0.375,bad light / blur
+TeamX_Jonas_Electronics_152.jpg,electronics,plastic,0.614,0.239,look-alike material
+TeamX_Dmytro_Metal_149.jpg,metal,plastic,0.613,0.349,label noise
+TeamX_Illia_Glass_124.jpg,glass,plastic,0.6,0.179,look-alike material
+TeamX_Dmytro_Metal_134.jpg,metal,glass,0.599,0.137,bad light / blur
+TeamX_Dmytro_Metal_128.jpg,metal,electronics,0.58,0.163,other
+TeamX_Illia_Plastic_126.jpg,plastic,electronics,0.57,0.173,other
+TeamX_Illia_Plastic_141.jpg,plastic,glass,0.568,0.254,unclear object
+TeamX_Illia_Reject_147.jpg,reject,paper,0.566,0.031,look-alike material
+TeamX_Illia_Paper_132.jpg,paper,reject,0.554,0.055,look-alike material
+TeamX_Illia_Reject_145.jpg,reject,plastic,0.536,0.126,unclear object
+TeamX_Mykhailo_Organic_146.jpg,organic,paper,0.534,0.059,look-alike material
+TeamX_Mykhailo_Organic_150.jpg,organic,electronics,0.531,0.251,other
+TeamX_Illia_Plastic_144.jpg,plastic,paper,0.527,0.242,look-alike material
+TeamX_Illia_Reject_149.jpg,reject,metal,0.512,0.03,look-alike material
+TeamX_Illia_Glass_141.jpg,glass,electronics,0.51,0.365,other
+TeamX_Illia_Reject_140.jpg,reject,electronics,0.501,0.394,other
+TeamX_Illia_Glass_133.jpg,glass,metal,0.496,0.397,unclear object
+TeamX_Illia_Plastic_147.jpg,plastic,glass,0.489,0.001,label noise
+TeamX_Illia_Plastic_150.jpg,plastic,glass,0.488,0.486,bad light / blur
+TeamX_Illia_Plastic_146.jpg,plastic,reject,0.477,0.015,bad light / blur
+TeamX_Jonas_Electronics_148.jpg,electronics,plastic,0.453,0.322,glare / reflection
+TeamX_Illia_Glass_136.jpg,glass,reject,0.452,0.342,unclear object
+TeamX_Illia_Plastic_124.jpg,plastic,electronics,0.405,0.129,other
+TeamX_Illia_Plastic_145.jpg,plastic,electronics,0.404,0.036,look-alike material
+TeamX_Illia_Glass_146.jpg,glass,reject,0.393,0.106,unclear object
+TeamX_Dmytro_Metal_147.jpg,metal,reject,0.362,0.226,bad light / blur
+TeamX_Illia_Plastic_149.jpg,plastic,electronics,0.36,0.314,unclear object
+TeamX_Dmytro_Metal_132.jpg,metal,glass,0.346,0.14,look-alike material
+TeamX_Illia_Plastic_127.jpg,plastic,organic,0.304,0.083,unclear object

@@ -1,0 +1,9 @@
+cause,count,share
+look-alike material,30,0.36
+unclear object,24,0.29
+other,10,0.12
+bad light / blur,9,0.11
+glare / reflection,5,0.06
+label noise,3,0.04
+reject vs electronics,2,0.02
+cluttered background,1,0.01

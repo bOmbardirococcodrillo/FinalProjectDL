@@ -12,7 +12,7 @@
  "input": "float32 [N,3,S,S], RGB, values 0..1 (divide the pixel values by 255). No mean/std needed: it is inside the model.",
  "resize": "squash the whole image to size x size (no cropping), bilinear; first apply the phone's EXIF rotation",
  "output": "float32 [N, n_classes] probabilities that sum to 1, same order as 'classes'",
- "confidence_threshold": null,
+ "confidence_threshold": 0.9,
  "source_run": "efficientnet_b0_finetune1_s0_final",
  "val_macro_f1": 0.5937810988189458
 }

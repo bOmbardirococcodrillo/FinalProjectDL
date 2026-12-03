@@ -1,0 +1,11 @@
+model,true,predicted,count,share_of_true_class
+efficientnet_b0_finetune1_s0_final,reject,electronics,15,0.556
+efficientnet_b0_finetune1_s0_final,metal,glass,11,0.407
+efficientnet_b0_finetune1_s0_final,plastic,electronics,6,0.222
+efficientnet_b0_finetune1_s0_final,electronics,reject,5,0.172
+efficientnet_b0_finetune1_s0_final,plastic,glass,5,0.185
+sum of 3 seeds,metal,glass,33,0.407
+sum of 3 seeds,reject,electronics,33,0.407
+sum of 3 seeds,electronics,reject,23,0.264
+sum of 3 seeds,organic,plastic,17,0.202
+sum of 3 seeds,plastic,reject,16,0.198
