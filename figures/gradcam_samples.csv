@@ -1,0 +1,25 @@
+group,file,true,predicted,confidence,looked_at
+correct,TeamX_Jonas_Electronics_142.jpg,electronics,electronics,0.692,object
+correct,TeamX_Illia_Glass_129.jpg,glass,glass,0.991,object
+correct,TeamX_Dmytro_Metal_145.jpg,metal,metal,0.913,object
+correct,TeamX_Mykhailo_Organic_152.jpg,organic,organic,0.996,object
+correct,TeamX_Illia_Paper_131.jpg,paper,paper,0.997,unclear
+correct,TeamX_Illia_Plastic_139.jpg,plastic,plastic,0.611,object
+correct,TeamX_Illia_Reject_150.jpg,reject,reject,0.984,background
+correct,TeamX_Jonas_Electronics_153.jpg,electronics,electronics,0.938,object
+correct,TeamX_Illia_Glass_127.jpg,glass,glass,0.98,object
+correct,TeamX_Dmytro_Metal_146.jpg,metal,metal,0.438,object
+correct,TeamX_Mykhailo_Organic_129.jpg,organic,organic,0.998,object     
+correct,TeamX_Illia_Paper_140.jpg,paper,paper,1.0,object
+wrong,TeamX_Jonas_Electronics_148.jpg,electronics,plastic,0.453,background or edges
+wrong,TeamX_Illia_Glass_143.jpg,glass,plastic,0.741,object
+wrong,TeamX_Dmytro_Metal_135.jpg,metal,glass,0.804,object
+wrong,TeamX_Mykhailo_Organic_137.jpg,organic,paper,0.746,unclear
+wrong,TeamX_Illia_Paper_134.jpg,paper,reject,0.937,object
+wrong,TeamX_Illia_Plastic_141.jpg,plastic,glass,0.568,both
+wrong,TeamX_Illia_Reject_146.jpg,reject,electronics,0.976,object
+wrong,TeamX_Jonas_Electronics_134.jpg,electronics,reject,0.955,object
+wrong,TeamX_Illia_Glass_136.jpg,glass,reject,0.452,object
+wrong,TeamX_Dmytro_Metal_136.jpg,metal,plastic,0.694,both
+wrong,TeamX_Mykhailo_Organic_134.jpg,organic,plastic,0.73,object
+wrong,TeamX_Illia_Paper_132.jpg,paper,reject,0.554,background or edges
