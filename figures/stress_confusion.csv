@@ -1,0 +1,8 @@
+,pred_electronics,pred_glass,pred_metal,pred_organic,pred_paper,pred_plastic,pred_reject
+true_electronics,7,0,0,0,0,0,1
+true_glass,1,5,1,0,0,1,0
+true_metal,4,0,2,1,0,0,1
+true_organic,0,0,0,4,0,3,1
+true_paper,1,0,0,0,0,5,2
+true_plastic,0,1,0,1,0,6,0
+true_reject,1,0,0,0,0,3,4
