@@ -6,12 +6,12 @@ import numpy as np
 import onnxruntime as ort
 from PIL import Image, ImageOps
 
-EXPORT = Path(__file__).resolve().parent.parent / "export"
-MODEL_PATH = EXPORT / "model.onnx"          # пізніше можна замінити на model_int8.onnx
+EXPORT = Path(__file__).resolve().parent.parent / "mod"
+MODEL_PATH = EXPORT / "model_int8.onnx"          
 labels = json.loads((EXPORT / "labels.json").read_text(encoding="utf-8"))
 CLASSES = labels["classes"]
 SIZE = labels["image_size"]
-THRESHOLD = labels.get("threshold") or 0.5  # тимчасово 0.5, поки немає порогу з валідації
+THRESHOLD = 0.9  
 
 session = ort.InferenceSession(str(MODEL_PATH), providers=["CPUExecutionProvider"])
 input_name = session.get_inputs()[0].name
@@ -20,8 +20,8 @@ input_name = session.get_inputs()[0].name
 def preprocess(img: Image.Image) -> np.ndarray:
     img = ImageOps.exif_transpose(img).convert("RGB")
     img = img.resize((SIZE, SIZE), Image.BILINEAR)
-    x = np.asarray(img, dtype=np.float32) / 255.0   # 0..1, нормалізація вже всередині моделі
-    return x.transpose(2, 0, 1)[None]               # [1,3,S,S]
+    x = np.asarray(img, dtype=np.float32) / 255.0   
+    return x.transpose(2, 0, 1)[None]               
 
 
 def predict(img):
