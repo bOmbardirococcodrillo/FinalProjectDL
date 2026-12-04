@@ -1,11 +1,10 @@
 # Smart Waste-Sorting Assistant
 
-Deep Learning (FMISB21502) final project, Vilnius Tech (VGTU).
+Deep Learning  final project, Vilnius Tech (VGTU).
 A web app that takes a photo of one waste item and says which class it belongs to: top 3 classes with confidence, "unsure" when the model is not confident, and "not a recognised waste item" for things that are not waste.
 
-**Team:** TeamX: Jonas, Mykhailo, Dmytro, Illia
+**Team:** TeamX: Jonas-Modestas MakutunoviČ, Mykhailo Masnyk, Dmytro Papii, Illia Horovyi
 
-> The app can be wrong. It is a course project, not an official sorting guide. Always follow your local bin rules.
 
 ---
 
@@ -200,4 +199,4 @@ Details: [`docs/model_card.md`](docs/model_card.md).
 
 ## 9. Use of AI assistants
 
-We used an AI coding assistant (Claude, by Anthropic) during the project for help with: the first versions of the helper scripts (photo preparation, split, training, export, evaluation, Grad-CAM, quantization), Kaggle and Git instructions, and explanations of the results. The team took the photos, ran all training and evaluation, checked the outputs, labelled the error causes by hand, and is responsible for the code and results. Every team member can explain the code in this repository.
+We used an AI coding assistant (Claude, by Anthropic) during the project for help with: the first versions of the helper scripts (photo preparation, split, training, export, evaluation, Grad-CAM, quantization), Kaggle and Git instructions, and explanations of the results. The team took the photos, ran all training and evaluation, checked the outputs, labelled the error causes by hand, and is responsible for the code and results. 
